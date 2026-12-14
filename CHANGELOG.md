@@ -1,5 +1,20 @@
 # Changelog
 
+## [v1.1.0] - 2026-12-14
+
+- Added an internal scrollbar on the left-hand drawer menu to improve user experience when courses contain a large number of sections
+- Fixed left-hand drawer state persistence so its open/closed state is remembered when navigating between pages.
+- Fixed visibility issue of notification controls toggles
+- Fixed course banner title alignment issue
+- Fixed tiles course format issue with overlay overlapping footer
+- Fixed issue with inconsistent alignment of ordered and unordered lists 
+- Fixed issue with RHS drawer gap at top when page scrolls and header moves upwards
+- Fixed issue with large and inconsistent gaps between LHS drawer and page content
+- Fixed issue with enlarged checkbox alignment and display
+- Fixed issue with inline SCORM content displaying with a very short height
+- Added bottom margin to page content headings and paragraphs
+
+
 ## [v1.0.1] - 2026-10-05
 
 - Fixed shared template logic to resolve UI rendering issues preventing the CK Editor and resource search components from displaying correctly.
