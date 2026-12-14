@@ -1,7 +1,32 @@
-.reportbuilder-toggle-card {
-  .toggle-card-button {
-    i.toggle-card-icon {
-      color: core.nhsuk-colour("white");
+.path-admin-reportbuilder {
+  .reportbuilder-toggle-card {
+    .toggle-card-button {
+      box-shadow: none;
+
+      &:focus,
+      &:focus-visible {
+        background-color: transparent;
+        border-color: core.nhsuk-colour("black");
+        box-shadow:
+          inset 0 0 0 2px core.nhsuk-colour("black"),
+          0 0 0 4px core.nhsuk-colour("yellow");
+        outline: 3px solid transparent;
+      }
+    }
+  }
+
+  .reportbuilder-sidebar-menu {
+    .list-group-item-action {
+      &:focus,
+      &:focus-visible {
+        position: relative;
+        z-index: 1; // Keeps the outer yellow halo above adjacent list-group-items
+        border-color: core.nhsuk-colour("black");
+        box-shadow:
+          inset 0 0 0 2px core.nhsuk-colour("black"),
+          0 0 0 4px core.nhsuk-colour("yellow");
+        outline: 3px solid transparent;
+      }
     }
   }
 }
@@ -17,3 +42,4 @@
     }
   }
 }
+
